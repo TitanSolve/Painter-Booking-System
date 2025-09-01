@@ -8,10 +8,6 @@ A full‑stack demo application for matching **customers** with available **pain
 - 🎨 **Polished React UI** with TailwindCSS and subtle animations (Framer Motion).
 - 💾 **SQLite + Sequelize** out of the box (no external DB required).
 
-> This README was generated on **2025-09-01** from the uploaded project structure to be ready-to-run.
->
-> If something differs from your local copy, use this as a starting point and tweak as needed.
-
 ---
 
 ## Tech Stack
@@ -337,7 +333,3 @@ curl -sX POST http://localhost:4000/availability   -H "Authorization: Bearer $PT
 - Dockerize for one‑command spin‑up
 
 ---
-
-## License
-
-Add a license of your choice (e.g., MIT) at the repository root.
