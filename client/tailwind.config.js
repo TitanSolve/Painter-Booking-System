@@ -1,0 +1,2 @@
+/** @type {import("tailwindcss").Config} */
+export default { content:["./index.html","./src/**/*.{js,jsx}"], theme:{ extend:{ colors:{ brand:"#4f46e5" }, backgroundImage:{ "animated-gradient":"linear-gradient(60deg,#4f46e5,#06b6d4,#22c55e,#a855f7)" }, keyframes:{ gradient:{ "0%,100%":{"background-position":"0% 50%"},"50%":{"background-position":"100% 50%"}}, float:{ "0%,100%":{transform:"translateY(0px)"},"50%":{transform:"translateY(-12px)"}} }, animation:{ gradient:"gradient 12s ease infinite", float:"float 8s ease-in-out infinite" } } }, plugins:[] }
